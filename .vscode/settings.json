@@ -1,0 +1,89 @@
+{
+	"cSpell.words": [
+		"ahooks",
+		"antd",
+		"Cascader",
+		"clast",
+		"clsx",
+		"compgrp",
+		"drillhole",
+		"drillplan",
+		"ETAL",
+		"FDUP",
+		"GEOTECH",
+		"glvc",
+		"Grainsize",
+		"Intervallength",
+		"LITHOSUPERGR",
+		"lokalise",
+		"MSVN",
+		"Popconfirm",
+		"PREPDUP",
+		"Protolith",
+		"reduxjs",
+		"Sericite",
+		"sider",
+		"svgr",
+		"taze",
+		"undeleting",
+		"undeletion",
+		"vite",
+		"vitepress",
+		"zustand"
+	],
+	// Disable the default formatter, use eslint instead
+	"prettier.enable": false,
+	// Auto fix
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit",
+		"source.organizeImports": "never"
+	},
+	"editor.formatOnSave": true,
+	"editor.renderWhitespace": "all",
+	// Enable eslint for all supported languages
+	"eslint.validate": [
+		"javascript",
+		"javascriptreact",
+		"typescript",
+		"typescriptreact",
+		"vue",
+		"html",
+		"markdown",
+		"json",
+		"jsonc",
+		"yaml"
+	],
+	"i18n-ally.localesPaths": "src/locales",
+	// https://github.com/lokalise/i18n-ally/wiki/Path-Matcher
+	"i18n-ally.namespace": true,
+	"i18n-ally.pathMatcher": "{locale}/{namespaces}.json",
+	"i18n-ally.sourceLanguage": "zh-CN",
+	"i18n-ally.displayLanguage": "zh-CN",
+	"i18n-ally.enabledFrameworks": [
+		"react-i18next"
+	],
+	"i18n-ally.keystyle": "nested",
+	"svg.preview.background": "editor",
+	"gitlens.defaultDateFormat": "YYYY-MM-DD HH:mm:ss",
+	"git-graph.date.format": "ISO Date & Time",
+	"workbench.colorCustomizations": {
+		"activityBar.activeBackground": "#1f6fd0",
+		"activityBar.background": "#1f6fd0",
+		"activityBar.foreground": "#e7e7e7",
+		"activityBar.inactiveForeground": "#e7e7e799",
+		"activityBarBadge.background": "#ee90bb",
+		"activityBarBadge.foreground": "#15202b",
+		"commandCenter.border": "#e7e7e799",
+		"sash.hoverBorder": "#1f6fd0",
+		"statusBar.background": "#1857a4",
+		"statusBar.foreground": "#e7e7e7",
+		"statusBarItem.hoverBackground": "#1f6fd0",
+		"statusBarItem.remoteBackground": "#1857a4",
+		"statusBarItem.remoteForeground": "#e7e7e7",
+		"titleBar.activeBackground": "#1857a4",
+		"titleBar.activeForeground": "#e7e7e7",
+		"titleBar.inactiveBackground": "#1857a499",
+		"titleBar.inactiveForeground": "#e7e7e799"
+	},
+	"peacock.color": "#1857a4"
+}
